@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">M<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#activities">Activities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero section" id="home">
+      <div class="hero-content">
+        <p class="tag">Fourth Year Computer Science Student</p>
+        <h1>Hi, I’m <span>Esraa Yousrei</span></h1>
+        <h2>I build web and AI-powered digital products.</h2>
+
+        <p class="hero-text">
+          I’m interested in Artificial Intelligence, Machine Learning, Web Development,
+          and UI/UX design. I enjoy turning ideas into real, usable products with clean
+          interfaces and meaningful user experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">View My Work</a>
+          <a href="CV2025.pdf" class="btn secondary" download>Download CV</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="profile-circle">
+          <span>ES</span>
+        </div>
+        <h3>Esraa Yousrei</h3>
+        <p>CS Student • Flutter Developer • Web Developer</p>
+
+        <div class="mini-stats">
+          <div><strong>4+</strong><span>Projects</span></div>
+          <div><strong>AI</strong><span>Focus</span></div>
+          <div><strong>Web</strong><span>Skills</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-title">
+        <p>About Me</p>
+        <h2>Who I Am</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>My Profile</h3>
+          <p>
+            I am a fourth-year Computer Science student with a strong interest in
+            building practical software solutions. My work combines technical skills
+            with creativity, especially in AI, data science, frontend development,
+            and user-centered design.
+          </p>
+        </div>
+
+        <div class="about-card">
+          <h3>What I’m Looking For</h3>
+          <p>
+            I’m looking for opportunities where I can grow as a developer, work on
+            real-world problems, and contribute to projects that create value for users.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-title">
+        <p>Portfolio</p>
+        <h2>Featured Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-icon">🧴</span>
+            <span class="project-type">AI Product</span>
+          </div>
+
+          <h3>DermaLens AI</h3>
+          <p>
+            A web and mobile product concept that uses AI to analyze skin images,
+            detect issues such as acne or pigmentation, and provide a personalized
+            treatment plan.
+          </p>
+
+          <div class="chips">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>AI Concept</span>
+          </div>
+
+          <p class="role"><strong>My Role:</strong> UI design, frontend implementation, product flow.</p>
+
+          <div class="project-links">
+            <a href="#">GitHub</a>
+            <a href="#">Demo / Video</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-icon">🚶</span>
+            <span class="project-type">Graduation Project</span>
+          </div>
+
+          <h3>Insta Aid</h3>
+          <p>
+            Insta Aid is a medical emergency assistance platform designed to help users
+    quickly access first aid instructions and emergency support in critical situations.
+    The platform provides simple step-by-step guidance for common emergencies.
+          </p>
+
+          <div class="chips">
+            <span>Flutter</span>
+            <span>ML</span>
+            <span>Web Development</span>
+            <span>Ai</span>
+          </div>
+
+          <p class="role"><strong>My Role:</strong> Data preprocessing, feature extraction, model evaluation.</p>
+
+          <div class="project-links">
+            <a href="#">GitHub</a>
+            <a href="#">Presentation</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-icon">📊</span>
+            <span class="project-type">Machine Learning</span>
+          </div>
+
+          <h3>Customer Churn Prediction</h3>
+          <p>
+            A predictive analytics project that identifies customers likely to leave
+            a service using classification models and data preprocessing techniques.
+          </p>
+
+          <div class="chips">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>Scikit-learn</span>
+            <span>XGBoost</span>
+          </div>
+
+          <p class="role"><strong>My Role:</strong> Cleaning data, training models, analyzing results.</p>
+
+          <div class="project-links">
+            <a href="#">GitHub</a>
+            <a href="#">Report</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-icon">🌿</span>
+            <span class="project-type">Deep Learning</span>
+          </div>
+
+          <h3>Plant Disease Detection</h3>
+          <p>
+            A computer vision project that classifies plant leaf diseases using
+            pretrained deep learning models and image classification techniques.
+          </p>
+
+          <div class="chips">
+            <span>TensorFlow</span>
+            <span>Keras</span>
+            <span>CNN</span>
+            <span>MobileNet</span>
+          </div>
+
+          <p class="role"><strong>My Role:</strong> Model training, evaluation, and result visualization.</p>
+
+          <div class="project-links">
+            <a href="#">GitHub</a>
+            <a href="#">Demo / Slides</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-title">
+        <p>Skills</p>
+        <h2>Technologies I Use</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Languages</h3>
+          <span>Python</span>
+          <span>JavaScript</span>
+          <span>C++</span>
+          <span>SQL</span>
+        </div>
+
+        <div class="skill-box">
+          <h3>Web Development</h3>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>Responsive Design</span>
+          <span>UI/UX</span>
+        </div>
+
+        <div class="skill-box">
+          <h3>AI & Data</h3>
+          <span>Machine Learning</span>
+          <span>Deep Learning</span>
+          <span>Pandas</span>
+          <span>Scikit-learn</span>
+        </div>
+
+        <div class="skill-box">
+          <h3>Tools</h3>
+          <span>GitHub</span>
+          <span>VS Code</span>
+          <span>Figma</span>
+          <span>Kaggle</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="activities">
+      <div class="section-title">
+        <p>Experience</p>
+        <h2>Student Activities & Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>2026</span>
+          <h3>Graduation Project Team Member</h3>
+          <p>Worked on a research-based AI project involving sensor data, preprocessing, and model evaluation.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span>2025</span>
+          <h3>Course Projects</h3>
+          <p>Built multiple academic projects in machine learning, deep learning, web development, and UI design.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span>2024</span>
+          <h3>Design & Presentation Work</h3>
+          <p>Prepared professional presentations, documentation, and product concepts for academic assignments.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-title">
+        <p>Contact</p>
+        <h2>Let’s Connect</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <p>Email: <a href="esraayosrei4@gmail.com">esraayosrei4@gmail.com</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/esraa-yosrei-86813b289/">https://www.linkedin.com/in/esraa-yosrei-86813b289/</a></p>
+          <p>GitHub: <a href="https://github.com/esraa-yosrei">https://github.com/esraa-yosrei</a></p>
+          <a href="CV2025.pdf" class="btn primary" download>Download CV</a>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" />
+          <input type="email" placeholder="Your Email" />
+          <textarea placeholder="Your Message"></textarea>
+          <button type="submit" class="btn primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Your Name. Built with HTML & CSS.</p>
+  </footer>
+
+</body>
+</html>
